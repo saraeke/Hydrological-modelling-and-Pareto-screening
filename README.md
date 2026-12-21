@@ -17,10 +17,10 @@ Pareto screening is performed separately for each watershed, with all three obje
 
 ## Scripts
 
-- `01_NRCS_excess_rainfall.py`
-- `02_spatial_preprocessing_IUH.py`
-- `03_runoff_convolution.py`
-- `04_temporal_moments_pareto.py`
+- `01_NRCS_excess_rainfall.ipynb`
+- `02_Spatial_preprocessing_IUH.ipynb`
+- `03_Runoff_convolution.ipynb`
+- `04_Temporal_moments_pareto_screening.ipynb`
 
 Scripts should be executed in the order listed above.
 
